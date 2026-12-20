@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 
 import { PrivacyBar } from "@/components/Privacy";
 import SiteFooter from "@/components/SiteFooter";
@@ -16,6 +16,9 @@ export const metadata: Metadata = {
   title: "JhatpatEdit — Free photo, signature & PDF tools",
   description: "Crop, resize and compress photos and signatures to the size forms need, remove backgrounds, turn images into PDFs, merge and compress PDFs — all in your browser. Nothing is uploaded.",
 };
+
+// Tints the browser bar on phones to match the charcoal header.
+export const viewport: Viewport = { themeColor: "#1f1f21" };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
