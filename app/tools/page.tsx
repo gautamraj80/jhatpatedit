@@ -1,7 +1,6 @@
 import Link from "next/link";
 
 import Icon from "@/components/Icon";
-import { PrivacyPromise } from "@/components/Privacy";
 
 export const metadata = { title: "Free tools — JhatpatEdit" };
 
@@ -22,7 +21,6 @@ export default function ToolsPage() {
             <h1>Free tools for your application</h1>
             <p className="page-lede">Get your documents ready for any recruitment form. Everything runs in your browser.</p>
           </div>
-          <PrivacyPromise />
         </div>
       </section>
       <div className="container">

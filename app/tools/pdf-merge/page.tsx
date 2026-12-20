@@ -1,7 +1,5 @@
 import Link from "next/link";
 
-import { PrivacyPromise } from "@/components/Privacy";
-
 import PdfMerge from "@/components/tools/PdfMerge";
 
 export const metadata = { title: "Merge PDFs — JhatpatEdit" };
@@ -18,7 +16,6 @@ export default function Page() {
             <h1>Merge PDFs</h1>
             <p className="page-lede">Combine several PDFs into one, in the order you choose.</p>
           </div>
-          <PrivacyPromise />
         </div>
       </section>
       <div className="container">

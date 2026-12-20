@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 import Icon from "@/components/Icon";
-import { PrivacyExplainer, PrivacyPromise } from "@/components/Privacy";
+import { PrivacyExplainer } from "@/components/Privacy";
 
 import ImageEditor from "@/components/tools/ImageEditor";
 
@@ -24,7 +24,6 @@ export default function HomePage() {
             </h1>
             <p className="page-lede">Crop, adjust and compress your photo, signature or thumb impression to the exact size a form asks for — then compare before and after.</p>
           </div>
-          <PrivacyPromise dark />
         </div>
       </section>
 

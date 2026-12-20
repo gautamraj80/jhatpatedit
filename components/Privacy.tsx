@@ -21,30 +21,6 @@ export function PrivacyBar() {
   );
 }
 
-const PROMISES = ["No upload", "No storage", "No sign-up"];
-
-/** Large promise card for page headers. */
-export function PrivacyPromise({ dark = false }: { dark?: boolean }) {
-  return (
-    <aside className={dark ? "privacy-promise privacy-promise-dark" : "privacy-promise"} aria-label="Privacy promise">
-      <span className="privacy-promise-icon" aria-hidden="true">
-        <Icon name="lock" size={26} />
-      </span>
-      <div>
-        <strong className="privacy-promise-title">100% private</strong>
-        <p>Your files are processed in your own browser and never sent to any server.</p>
-        <ul>
-          {PROMISES.map((item) => (
-            <li key={item}>
-              <Icon name="check" size={15} /> {item}
-            </li>
-          ))}
-        </ul>
-      </div>
-    </aside>
-  );
-}
-
 const STEPS = [
   { icon: "upload" as const, title: "You choose a file", text: "It is opened inside this browser tab — it is not sent anywhere." },
   { icon: "zap" as const, title: "Your device does the work", text: "Cropping, compressing, background removal and PDFs all run on your phone or computer." },
