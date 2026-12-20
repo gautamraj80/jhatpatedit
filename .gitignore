@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Next.js build output and generated files
+.next/
+out/
+build/
+next-env.d.ts
+*.tsbuildinfo
+
+# Tool assets copied/downloaded on install by scripts/prepare-assets.mjs
+public/pdf.worker.min.mjs
+public/mediapipe/
+public/models/
+
+# Environment files (none are needed today; never commit secrets)
+.env
+.env*.local
+
+# Deployment
+.vercel/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+*.swp

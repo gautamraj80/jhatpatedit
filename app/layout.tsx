@@ -1,0 +1,29 @@
+import type { Metadata } from "next";
+
+import { PrivacyBar } from "@/components/Privacy";
+import SiteFooter from "@/components/SiteFooter";
+import SiteHeader from "@/components/SiteHeader";
+
+// Brand typeface: Newsreader Variable (weight + optical size axes, upright and italic), self-hosted from npm.
+import "@fontsource-variable/newsreader/opsz.css";
+import "@fontsource-variable/newsreader/opsz-italic.css";
+
+import "./globals.css";
+
+export const metadata: Metadata = {
+  title: "JhatpatEdit — Free photo, signature & PDF tools",
+  description: "Crop, resize and compress photos and signatures to the size forms need, remove backgrounds, turn images into PDFs, merge and compress PDFs — all in your browser. Nothing is uploaded.",
+};
+
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+  return (
+    <html lang="en">
+      <body id="top">
+        <SiteHeader />
+        <PrivacyBar />
+        <main>{children}</main>
+        <SiteFooter />
+      </body>
+    </html>
+  );
+}

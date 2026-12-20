@@ -1,0 +1,16 @@
+# Local development only (production is deployed on Vercel).
+services:
+  app:
+    image: node:22-alpine
+    working_dir: /app
+    environment:
+      # File-change events do not cross Windows/macOS bind mounts; poll so edits hot-reload.
+      WATCHPACK_POLLING: "true"
+    command: sh -c "npm install && npm run dev"
+    ports:
+      - "3000:3000"
+    volumes:
+      - .:/app
+      - node-modules:/app/node_modules
+volumes:
+  node-modules:
