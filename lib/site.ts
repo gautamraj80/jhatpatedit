@@ -1,3 +1,5 @@
+import { TOOLS } from "./tools";
+
 /** The live site. Used in robots.txt, sitemap.xml and page metadata. */
 const PRODUCTION_URL = "https://www.jhatpatedit.in";
 
@@ -16,12 +18,10 @@ function resolveSiteUrl(): string {
 
 export const SITE_URL = resolveSiteUrl();
 
-/** Every public page, used by the sitemap. Add new tool pages here. */
+/** Every public page, used by the sitemap: every tool (see lib/tools.ts), the tools index, about and privacy. */
 export const PAGES: { path: string; priority: number }[] = [
-  { path: "/", priority: 1 },
-  { path: "/tools/remove-background", priority: 0.9 },
-  { path: "/tools/images-to-pdf", priority: 0.9 },
-  { path: "/tools/pdf-compress", priority: 0.9 },
-  { path: "/tools/pdf-merge", priority: 0.9 },
-  { path: "/tools", priority: 0.6 },
+  ...TOOLS.map((tool) => ({ path: tool.href, priority: tool.href === "/" ? 1 : 0.9 })),
+  { path: "/tools", priority: 0.7 },
+  { path: "/about", priority: 0.5 },
+  { path: "/privacy", priority: 0.5 },
 ];

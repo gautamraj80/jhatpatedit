@@ -1,21 +1,18 @@
 import Link from "next/link";
 
+import { TOOLS } from "@/lib/tools";
+
 import Icon from "./Icon";
 
 const COLUMNS = [
+  { title: "Image tools", links: TOOLS.filter((t) => t.group === "image").map((t) => ({ href: t.href, label: t.title })) },
+  { title: "PDF tools", links: TOOLS.filter((t) => t.group === "pdf").map((t) => ({ href: t.href, label: t.title })) },
   {
-    title: "Image tools",
+    title: "JhatpatEdit",
     links: [
-      { href: "/", label: "Photo & signature editor" },
-      { href: "/tools/remove-background", label: "Remove background" },
-    ],
-  },
-  {
-    title: "PDF tools",
-    links: [
-      { href: "/tools/images-to-pdf", label: "Images to PDF" },
-      { href: "/tools/pdf-merge", label: "Merge PDF" },
-      { href: "/tools/pdf-compress", label: "Compress PDF" },
+      { href: "/about", label: "About" },
+      { href: "/privacy", label: "Privacy Policy" },
+      { href: "/tools", label: "All tools" },
     ],
   },
 ];

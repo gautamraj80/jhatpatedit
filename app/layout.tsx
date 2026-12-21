@@ -13,8 +13,10 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "JhatpatEdit — Free photo, signature & PDF tools",
-  description: "Crop, resize and compress photos and signatures to the size forms need, remove backgrounds, turn images into PDFs, merge and compress PDFs — all in your browser. Nothing is uploaded.",
+  title: { default: "JhatpatEdit — Free Image Compressor, Resizer & PDF Tools", template: "%s | JhatpatEdit" },
+  description: "Compress and resize images, resize photos and signatures for forms, remove backgrounds, convert images to PDF, merge and compress PDFs — free, in your browser. Nothing is uploaded.",
+  applicationName: "JhatpatEdit",
+  openGraph: { type: "website", siteName: "JhatpatEdit", locale: "en_IN" },
 };
 
 // Tints the browser bar on phones to match the charcoal header.

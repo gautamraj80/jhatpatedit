@@ -1,5 +1,5 @@
 export type IconName =
-  | "arrow" | "compare" | "compress" | "crop" | "down" | "download" | "file" | "flip" | "image" | "lock" | "merge" | "rotateLeft" | "rotateRight" | "trash" | "up" | "upload" | "user" | "zap" | "check";
+  | "arrow" | "compare" | "compress" | "crop" | "down" | "download" | "file" | "flip" | "image" | "lock" | "merge" | "rotateLeft" | "rotateRight" | "trash" | "up" | "upload" | "user" | "zap" | "check" | "menu" | "x";
 
 // Small inline icon set (stroke icons, 24×24 grid) so the app needs no icon dependency.
 const PATHS: Record<IconName, React.ReactNode> = {
@@ -20,6 +20,8 @@ const PATHS: Record<IconName, React.ReactNode> = {
   up: <path d="m6 15 6-6 6 6" />,
   down: <path d="m6 9 6 6 6-6" />,
   compare: (<><rect x="3" y="4" width="18" height="16" rx="2" /><path d="M12 2v20" /></>),
+  menu: <path d="M4 7h16M4 12h16M4 17h16" />,
+  x: <path d="M6 6l12 12M18 6 6 18" />,
   check: <path d="m5 12.5 4.5 4.5L19 7.5" />,
   zap: <path d="M13 2 4 14h7l-1 8 9-12h-7z" fill="currentColor" strokeWidth={1.4} />,
 };
