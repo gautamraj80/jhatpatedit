@@ -30,12 +30,7 @@ export default function Page() {
             { title: "Arrange them", text: "Reorder, rotate or remove images, then choose page size, orientation, margins and file size." },
             { title: "Create and download", text: "Press “Create PDF”. Each image becomes one page, in the order shown." },
           ]}
-          faqs={[
-            { q: "How many images can I combine?", a: "As many as your device can handle — typically dozens of photos. Choose “Smaller PDF” to keep the file size low." },
-            { q: "What page size should I use?", a: "A4 is standard in India and most countries. “Same as image” makes each page exactly the size of its photo." },
-            { q: "Can I make the PDF smaller?", a: "Yes — the “Smaller PDF” option resizes and compresses photos. For an existing PDF, use Compress PDF." },
-            { q: "Are my images uploaded?", a: "No. The PDF is created in your browser on your own device." },
-          ]}
+          faqId="images-to-pdf"
         />
       </div>
     </>

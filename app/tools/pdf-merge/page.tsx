@@ -30,12 +30,7 @@ export default function Page() {
             { title: "Put them in order", text: "Move files up or down until the order is right; remove any you don't need." },
             { title: "Merge and download", text: "Press “Merge PDFs” and download one combined PDF." },
           ]}
-          faqs={[
-            { q: "Is there a limit on files or pages?", a: "No fixed limit — it depends on your device's memory. Typical sets of certificates and mark sheets merge in seconds." },
-            { q: "Can I merge password-protected PDFs?", a: "No. Protected PDFs can't be read; remove the password first." },
-            { q: "Will the quality change?", a: "No. Pages are copied as they are, so text stays sharp and selectable." },
-            { q: "Are my files uploaded?", a: "No. Merging happens in your browser on your own device." },
-          ]}
+          faqId="pdf-merge"
         />
       </div>
     </>

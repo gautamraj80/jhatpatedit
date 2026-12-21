@@ -22,6 +22,7 @@ export const SITE_URL = resolveSiteUrl();
 export const PAGES: { path: string; priority: number }[] = [
   ...TOOLS.map((tool) => ({ path: tool.href, priority: tool.href === "/" ? 1 : 0.9 })),
   { path: "/tools", priority: 0.7 },
+  { path: "/faq", priority: 0.6 },
   { path: "/about", priority: 0.5 },
   { path: "/privacy", priority: 0.5 },
 ];

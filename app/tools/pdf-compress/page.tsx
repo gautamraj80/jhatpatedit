@@ -30,12 +30,7 @@ export default function Page() {
             { title: "Choose a level", text: "“Smallest file” for strict limits, “Balanced” for most uses, “Best quality” when text must stay crisp." },
             { title: "Download", text: "See the size before and after, then download the compressed PDF." },
           ]}
-          faqs={[
-            { q: "How much smaller will my PDF get?", a: "Scanned PDFs often shrink by 70–90%. PDFs that are mostly text are already small and may not get smaller — the tool tells you and keeps your original." },
-            { q: "How do I get my PDF under 100 KB or 1 MB?", a: "Start with “Balanced”. If it is still too big, choose “Smallest file”. For very large scans, fewer pages or Images to PDF with “Smaller PDF” also help." },
-            { q: "Will I still be able to select text?", a: "No. To shrink the file, pages are turned into images, so text can't be selected or searched afterwards. Keep your original as well." },
-            { q: "Is my PDF uploaded?", a: "No. Compression happens in your browser on your own device." },
-          ]}
+          faqId="pdf-compress"
         />
       </div>
     </>

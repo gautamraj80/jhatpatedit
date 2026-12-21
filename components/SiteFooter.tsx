@@ -10,6 +10,7 @@ const COLUMNS = [
   {
     title: "JhatpatEdit",
     links: [
+      { href: "/faq", label: "FAQ" },
       { href: "/about", label: "About" },
       { href: "/privacy", label: "Privacy Policy" },
       { href: "/tools", label: "All tools" },

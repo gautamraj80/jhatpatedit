@@ -99,6 +99,9 @@ export default function SiteHeader() {
           </div>
         ))}
         <div className="mobile-menu-footer">
+          <Link href="/faq" onClick={() => setOpen(false)}>
+            FAQ
+          </Link>
           <Link href="/about" onClick={() => setOpen(false)}>
             About
           </Link>

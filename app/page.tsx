@@ -71,13 +71,7 @@ export default function HomePage() {
             { title: "Pick the form's size", text: "Choose a preset (passport photo, 3.5 × 4.5 cm, signature, thumb impression) or type your own size in px, cm, mm or inches and a maximum KB." },
             { title: "Crop, compare and download", text: "Drag the crop box, check the result in Compare, and download a file that matches the form's limits." },
           ]}
-          faqs={[
-            { q: "What size should a photo be for an online application form?", a: "Many Indian application forms ask for a passport-size photo of about 3.5 × 4.5 cm or 200 × 230 pixels, as a JPG of 20–50 KB. Requirements differ between forms, so always check your notification and type its exact size here." },
-            { q: "How do I resize my signature to 10–20 KB?", a: "Choose the Signature preset (140 × 60 px, 10–20 KB), crop around the signature and download. For a photo of a signature on paper, first use Remove background → Signature / document to make the paper clean white." },
-            { q: "Can I resize a photo in centimetres?", a: "Yes. Set the unit to cm, type the width and height (for example 3.5 × 4.5) and the DPI. The DPI is written into the file so it reports the correct print size." },
-            { q: "Why is my file below the minimum KB?", a: "Small images compress very well. Raise the dimensions or the maximum size, or choose PNG — some forms reject files below a minimum such as 20 KB." },
-            { q: "Is my photo uploaded anywhere?", a: "No. Everything happens in your browser on your own device. Your photo is never uploaded or stored." },
-          ]}
+          faqId="photo-editor"
         />
 
         <PrivacyExplainer />

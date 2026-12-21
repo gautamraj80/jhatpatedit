@@ -30,12 +30,7 @@ export default function Page() {
             { title: "Pick the new background", text: "White, light blue, any colour or transparent. Fine-tune the edges with the sliders and compare before and after." },
             { title: "Download or resize", text: "Download the result, or press “Resize for a form” to set the exact size and KB in the photo editor." },
           ]}
-          faqs={[
-            { q: "How do I make a passport photo with a white background?", a: "Choose “Person photo”, add your photo and select White. Then use “Resize for a form” to crop it to the required size, such as 3.5 × 4.5 cm or 200 × 230 pixels." },
-            { q: "Can it clean up a photo of my signature?", a: "Yes. Choose “Signature / document”. It keeps the ink and turns the paper clean white or transparent, even with shadows or uneven light. You can also make the ink pure black or blue." },
-            { q: "Does it work for objects or products?", a: "“Person photo” is made for photos of people. For objects it may not be accurate." },
-            { q: "Is my photo uploaded?", a: "No. Background removal runs in your browser on your own device. Your photo is never uploaded or stored." },
-          ]}
+          faqId="remove-background"
         />
       </div>
     </>

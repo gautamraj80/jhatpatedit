@@ -30,13 +30,7 @@ export default function Page() {
             { title: "Choose a target size", text: "Pick 20, 50, 100 KB or type any size. Each image is compressed to the best quality that fits under it." },
             { title: "Download", text: "See the size before and after, then download each image or all of them at once." },
           ]}
-          faqs={[
-            { q: "How do I compress an image to 20 KB or 50 KB?", a: "Add your image, choose 20 KB or 50 KB as the target size, and download. The tool finds the highest quality that fits under the limit, and can also shrink the dimensions if the image is too large to reach it." },
-            { q: "Will compressing reduce the image quality?", a: "Compression removes detail that is hard to see. At sensible sizes the difference is barely visible. Very small targets on large photos will look softer — choosing a smaller maximum dimension usually gives a cleaner result." },
-            { q: "Are my images uploaded to a server?", a: "No. Compression happens in your browser on your own device. Your images are never uploaded, sent or stored anywhere." },
-            { q: "Can I compress many images at once?", a: "Yes. Add as many images as you like; they are all compressed with the same settings, and you can download them one by one or all together." },
-            { q: "Should I choose JPG or WebP?", a: "Choose JPG for application forms and anything that must work everywhere. WebP gives smaller files for websites and modern apps." },
-          ]}
+          faqId="image-compressor"
         />
       </div>
     </>

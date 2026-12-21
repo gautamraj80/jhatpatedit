@@ -1,8 +1,12 @@
-import { faqJsonLd, webAppJsonLd, type Faq } from "@/lib/seo";
+import Link from "next/link";
+
+import { webAppJsonLd } from "@/lib/seo";
+
+import Icon from "./Icon";
 
 /**
- * Readable content under a tool: how-to steps and an FAQ. This is what search engines
- * understand a page by. Also emits JSON-LD (WebApplication + FAQPage) for rich results.
+ * Readable content under a tool: how-to steps plus a link to this tool's questions on /faq.
+ * Also emits WebApplication JSON-LD so search engines know the page is a free web app.
  */
 export default function ToolGuide({
   name,
@@ -10,21 +14,23 @@ export default function ToolGuide({
   path,
   howToTitle,
   steps,
-  faqs,
+  faqId,
 }: {
   name: string;
   description: string;
   path: string;
   howToTitle: string;
   steps: { title: string; text: string }[];
-  faqs: Faq[];
+  faqId: string;
 }) {
-  const jsonLd = [webAppJsonLd({ name, description, path }), faqJsonLd(faqs)];
   return (
     <>
       <section className="section guide">
         <div className="section-head">
           <h2>{howToTitle}</h2>
+          <Link href={`/faq#${faqId}`} className="link-arrow">
+            Questions? Read the FAQ <Icon name="arrow" size={15} />
+          </Link>
         </div>
         <ol className="guide-steps">
           {steps.map((step, index) => (
@@ -39,22 +45,8 @@ export default function ToolGuide({
         </ol>
       </section>
 
-      <section className="section guide">
-        <div className="section-head">
-          <h2>Frequently asked questions</h2>
-        </div>
-        <div className="faq-list">
-          {faqs.map((faq) => (
-            <details key={faq.q} className="faq">
-              <summary>{faq.q}</summary>
-              <p>{faq.a}</p>
-            </details>
-          ))}
-        </div>
-      </section>
-
       {/* Structured data for search engines; contains only page text, never user data. */}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webAppJsonLd({ name, description, path })).replace(/</g, "\\u003c") }} />
     </>
   );
 }
