@@ -172,8 +172,6 @@ input[type="checkbox"] { width: 18px; height: 18px; accent-color: var(--red); fl
 .footer-cols ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
 .footer-cols a { color: #e4e4e8; text-decoration: none; font-size: 1.02rem; }
 .footer-cols a:hover { color: #fff; text-decoration: underline; text-decoration-color: var(--red); text-underline-offset: 4px; }
-.footer-facts li { position: relative; padding-left: 16px; color: #a8a8ae; font-size: 0.98rem; font-style: italic; line-height: 1.35; }
-.footer-facts li::before { content: ""; position: absolute; left: 0; top: 0.55em; width: 6px; height: 6px; border-radius: 50%; background: var(--red); }
 
 /* Bottom bar + wordmark */
 .footer-bottom { position: relative; z-index: 1; max-width: 1160px; margin: 0 auto; padding: 18px 28px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; border-top: 1px solid rgba(255, 255, 255, 0.1); }

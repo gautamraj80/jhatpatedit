@@ -17,8 +17,6 @@ const COLUMNS = [
   },
 ];
 
-const FACTS = ["Free — no sign-up, no watermark", "Works on phones and computers", "Sizes in px, cm, mm or inches", "Presets are guides — check your form"];
-
 const PROMISES = ["No upload", "No storage", "No sign-up"];
 
 export default function SiteFooter() {
@@ -72,14 +70,6 @@ export default function SiteFooter() {
               </ul>
             </div>
           ))}
-          <div>
-            <h4>Good to know</h4>
-            <ul className="footer-facts">
-              {FACTS.map((fact) => (
-                <li key={fact}>{fact}</li>
-              ))}
-            </ul>
-          </div>
         </nav>
       </div>
 
